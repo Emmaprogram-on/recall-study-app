@@ -89,7 +89,7 @@ export default function FeynmanPage() {
   };
 
   const getSubjectColor = (subjectId: string) =>
-    subjects[subjectId]?.color ?? '#0d9488';
+    subjects[subjectId]?.color ?? '#2563eb';
 
   if (topics.length === 0) {
     return (
@@ -102,8 +102,8 @@ export default function FeynmanPage() {
           </p>
         </div>
         <Link
-          href="/"
-          className="px-6 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+          href="/dashboard"
+          className="px-6 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
         >
           Back to Dashboard
         </Link>
@@ -167,8 +167,8 @@ export default function FeynmanPage() {
         </div>
 
         {critique.overallFeedback && (
-          <div className="bg-teal-50 border border-teal-200/60 rounded-2xl p-6 mb-6">
-            <p className="text-teal-800 font-semibold mb-2">Overall Feedback</p>
+          <div className="bg-blue-50 border border-blue-200/60 rounded-2xl p-6 mb-6">
+            <p className="text-blue-800 font-semibold mb-2">Overall Feedback</p>
             <p className="text-stone-700 leading-relaxed">{critique.overallFeedback}</p>
           </div>
         )}
@@ -234,7 +234,7 @@ export default function FeynmanPage() {
             <p className="text-stone-900 font-semibold capitalize">Rating: {rating}</p>
             <button
               onClick={handleReset}
-              className="mt-4 px-6 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+              className="mt-4 px-6 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
             >
               Practice Another Topic
             </button>
@@ -288,7 +288,7 @@ export default function FeynmanPage() {
           value={explanation}
           onChange={(e) => setExplanation(e.target.value)}
           placeholder="Explain this topic in simple terms..."
-          className="w-full bg-stone-50 text-stone-800 rounded-xl p-4 min-h-[200px] resize-none border-2 border-stone-100 focus:outline-none focus:border-[#0d9488] placeholder-stone-400"
+          className="w-full bg-stone-50 text-stone-800 rounded-xl p-4 min-h-[200px] resize-none border-2 border-stone-100 focus:outline-none focus:border-[#2563eb] placeholder-stone-400"
         />
       </div>
 
@@ -301,7 +301,7 @@ export default function FeynmanPage() {
       <button
         onClick={handleSubmit}
         disabled={!explanation.trim() || isLoading}
-        className="w-full py-4 bg-[#0d9488] text-white rounded-xl font-semibold hover:bg-[#115e59] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
+        className="w-full py-4 bg-[#2563eb] text-white rounded-xl font-semibold hover:bg-[#1d4ed8] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
       >
         {isLoading ? 'Analyzing...' : 'Submit for Critique'}
       </button>

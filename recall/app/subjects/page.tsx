@@ -9,7 +9,7 @@ export default function SubjectsPage() {
   const [subjects, setSubjects] = useState<Subject[]>([]);
   const [showModal, setShowModal] = useState(false);
   const [newName, setNewName] = useState('');
-  const [selectedColor, setSelectedColor] = useState('#0d9488');
+  const [selectedColor, setSelectedColor] = useState('#3b82f6');
 
   useEffect(() => {
     setSubjects(getSubjects());
@@ -21,7 +21,7 @@ export default function SubjectsPage() {
     createSubject(newName.trim(), selectedColor);
     setSubjects(getSubjects());
     setNewName('');
-    setSelectedColor('#0d9488');
+    setSelectedColor('#3b82f6');
     setShowModal(false);
   };
 
@@ -34,7 +34,7 @@ export default function SubjectsPage() {
         </div>
         <button
           onClick={() => setShowModal(true)}
-          className="px-4 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+          className="px-4 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
         >
           + New Subject
         </button>
@@ -46,7 +46,7 @@ export default function SubjectsPage() {
           <p className="text-stone-500 mb-4">No subjects yet</p>
           <button
             onClick={() => setShowModal(true)}
-            className="px-6 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+            className="px-6 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
           >
             Create Your First Subject
           </button>
@@ -82,18 +82,18 @@ export default function SubjectsPage() {
                 value={newName}
                 onChange={(e) => setNewName(e.target.value)}
                 placeholder="e.g., Biology, History..."
-                className="w-full bg-stone-50 text-stone-900 rounded-xl p-3.5 border-2 border-stone-100 focus:outline-none focus:border-[#0d9488] placeholder-stone-400"
+                className="w-full bg-stone-50 text-stone-900 rounded-xl p-3.5 border-2 border-stone-100 focus:outline-none focus:border-[#2563eb] placeholder-stone-400"
               />
             </div>
 
             <div className="mb-6">
               <label className="text-stone-600 text-sm mb-3 block font-medium">Color</label>
               <div className="flex gap-2 flex-wrap">
-                {['#ef4444', '#f97316', '#eab308', '#22c55e', '#14b8a6', '#0d9488', '#8b5cf6', '#ec4899'].map((color) => (
+                {['#ef4444', '#f97316', '#eab308', '#22c55e', '#06b6d4', '#3b82f6', '#8b5cf6', '#ec4899'].map((color) => (
                   <button
                     key={color}
                     onClick={() => setSelectedColor(color)}
-                    className={`w-9 h-9 rounded-xl transition-all duration-200 ${selectedColor === color ? 'ring-2 ring-offset-2 ring-[#0d9488] scale-110' : 'hover:scale-105'}`}
+                    className={`w-9 h-9 rounded-xl transition-all duration-200 ${selectedColor === color ? 'ring-2 ring-offset-2 ring-[#2563eb] scale-110' : 'hover:scale-105'}`}
                     style={{ backgroundColor: color }}
                   />
                 ))}
@@ -110,7 +110,7 @@ export default function SubjectsPage() {
               <button
                 onClick={handleCreate}
                 disabled={!newName.trim()}
-                className="flex-1 py-3 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition disabled:opacity-50"
+                className="flex-1 py-3 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition disabled:opacity-50"
               >
                 Create
               </button>

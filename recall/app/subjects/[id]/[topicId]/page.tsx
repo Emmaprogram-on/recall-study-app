@@ -62,7 +62,7 @@ export default function TopicDetailPage({ params }: { params: Promise<{ id: stri
             type="text"
             value={editName}
             onChange={(e) => setEditName(e.target.value)}
-            className="bg-white text-stone-900 text-2xl font-bold rounded-xl p-2 border-2 border-stone-200 focus:outline-none focus:border-[#0d9488]"
+            className="bg-white text-stone-900 text-2xl font-bold rounded-xl p-2 border-2 border-stone-200 focus:outline-none focus:border-[#2563eb]"
           />
         ) : (
           <h1 className="text-2xl font-bold text-stone-900">{topic.name}</h1>
@@ -79,7 +79,7 @@ export default function TopicDetailPage({ params }: { params: Promise<{ id: stri
               <button
                 onClick={handleSave}
                 disabled={isSaving}
-                className="px-3 py-1.5 bg-[#0d9488] text-white rounded-lg text-sm font-medium hover:bg-[#115e59] transition"
+                className="px-3 py-1.5 bg-[#2563eb] text-white rounded-lg text-sm font-medium hover:bg-[#1d4ed8] transition"
               >
                 Save
               </button>
@@ -109,7 +109,7 @@ export default function TopicDetailPage({ params }: { params: Promise<{ id: stri
           <p className="text-stone-500 text-sm font-medium">Cards</p>
         </div>
         <div className="bg-white rounded-2xl p-5 flex-1 text-center border border-stone-200/80 shadow-sm shadow-stone-100/50">
-          <p className="text-2xl font-bold text-[#0d9488]">{stats.due}</p>
+          <p className="text-2xl font-bold text-[#2563eb]">{stats.due}</p>
           <p className="text-stone-500 text-sm font-medium">Due</p>
         </div>
         <div className="bg-white rounded-2xl p-5 flex-1 text-center border border-stone-200/80 shadow-sm shadow-stone-100/50">
@@ -124,7 +124,7 @@ export default function TopicDetailPage({ params }: { params: Promise<{ id: stri
           <textarea
             value={editNotes}
             onChange={(e) => setEditNotes(e.target.value)}
-            className="w-full bg-white text-stone-800 rounded-xl p-4 min-h-[300px] resize-y border-2 border-stone-200 focus:outline-none focus:border-[#0d9488]"
+            className="w-full bg-white text-stone-800 rounded-xl p-4 min-h-[300px] resize-y border-2 border-stone-200 focus:outline-none focus:border-[#2563eb]"
           />
         </div>
       ) : (

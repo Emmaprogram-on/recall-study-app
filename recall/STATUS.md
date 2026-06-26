@@ -2,6 +2,17 @@
 
 ---
 
+## Latest Update — 2026-06-19
+**What we worked on today:**
+
+| Task | Status |
+|------|--------|
+| Reorganized pending items: moved Auth system and Onboarding flow into Milestone 10 (Future Considerations) | `done` |
+| Built missing landing page sections: How It Works, Why ReCall, For Students, Contact, and Footer | `done` |
+| Fixed dashboard stuck on loading when accessed via local network IP — added `allowedDevOrigins` to `next.config.ts` | `done` |
+
+---
+
 ## Milestone 1: Foundation
 **Core data structures, storage, and the spaced repetition engine.**
 
@@ -78,20 +89,55 @@
 
 | Task | Status |
 |------|--------|
-| Responsive layout for mobile | `in_progress` |
-| Light mode redesign — light background, blue accent (#2563eb) | `in_progress` |
-| Subject color palette update for light mode | `pending` |
-| Auth system (user-provided, not in scope) | `pending` |
-| Onboarding flow (user-provided, deferred) | `pending` |
+| Responsive layout for mobile | `done` |
+| Light mode redesign — light background, blue accent (#2563eb) | `done` |
+| Subject color palette update for light mode | `done` |
 
 ---
 
-## Milestone 8: Future Considerations
+## Milestone 8: Landing Page
+**Hero section, social proof, nav, and full scrollable sections.**
+
+| Task | Status |
+|------|--------|
+| Navbar with logo(ReCall), nav links (Features, How It Works, Why ReCall, For Students, Contact), and Login/Sign Up buttons | `done` |
+| Hero section — headline, subheadline, and two CTA buttons | `done` |
+| Social proof row — avatar stack with "Used by over 5k students globally" text | `done` |
+| Trusted universities logo strip (MIT, Harvard, Princeton, etc.) | `done` |
+| Hero illustration — right-side graphic (Studying-pana.svg in /public) | `done` |
+| Features section — app preview screenshot with feature intro | `done` |
+| How It Works section — 4-step active recall workflow | `done` |
+| Why ReCall section — value proposition with stats grid | `done` |
+| For Students section — use-case cards (exam prep, language learning, self-study) | `done` |
+| Contact / final CTA section and footer | `done` |
+
+## Milestone 9: Dashboard Redesign
+**Full-width Layout A with blue accent and clean stat icons.**
+
+| Task | Status |
+|------|--------|
+| Replace centered layout with full-width dashboard that fills the entire screen | `done` |
+| Update accent color from teal to `#2563eb` across all dashboard components | `done` |
+| Hero banner — dark blue background, welcome text, daily goal ring, and 3 CTA buttons | `done` |
+| 6-column stat row — streak, due today, reviewed today, total cards, study time, avg accuracy | `done` |
+| Replace emoji icons in stat cards with clean SVG icons on a light blue `#eff6ff` background | `done` |
+| "All caught up" banner with blue-tinted background | `done` |
+| Weekly activity bar chart — blue for cards, amber for time (min) | `done` |
+| Study streak heatmap grid — 50-dot grid with blue intensity scale | `done` |
+| Card maturity bar — purple (New), amber (Learning), blue (Mastered) with subject mastery breakdown below | `done` |
+| Upcoming reviews bar chart — 7-day lookahead | `done` |
+| Recent sessions list — date, card count, study time, accuracy | `done` |
+
+## Milestone 10: Future Considerations
 **Not in initial scope, but worth noting.**
 
 | Task | Status |
 |------|--------|
+| Auth system (user-provided, not in scope) | `pending` |
+| Onboarding flow (user-provided, deferred) | `pending` |
 | Backend / cloud sync | `pending` |
 | Import/export (CSV, Anki) | `pending` |
 | Collaboration features | `pending` |
 | AI-powered card generation refinement | `pending` |
+
+hybee001

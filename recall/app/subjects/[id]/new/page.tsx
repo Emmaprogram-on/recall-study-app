@@ -85,7 +85,7 @@ export default function NewTopicPage({ params }: { params: Promise<{ id: string 
     return (
       <div className="max-w-2xl mx-auto px-4 py-8">
         <div className="text-center mb-8">
-          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-[#0d9488] to-emerald-400 flex items-center justify-center text-3xl shadow-lg shadow-teal-900/15">✨</div>
+          <div className="w-16 h-16 mx-auto mb-4 rounded-full bg-gradient-to-br from-[#2563eb] to-emerald-400 flex items-center justify-center text-3xl shadow-lg shadow-blue-900/15">✨</div>
           <h1 className="text-3xl font-bold text-stone-900 mb-2">Cards Generated!</h1>
           <p className="text-stone-500">
             {cards.length} challenges created from your notes
@@ -127,7 +127,7 @@ export default function NewTopicPage({ params }: { params: Promise<{ id: string 
           </button>
           <button
             onClick={() => router.push('/study')}
-            className="flex-1 py-3 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+            className="flex-1 py-3 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
           >
             Start Review
           </button>
@@ -194,14 +194,14 @@ export default function NewTopicPage({ params }: { params: Promise<{ id: string 
           value={topicName}
           onChange={(e) => setTopicName(e.target.value)}
           placeholder="e.g., Photosynthesis, World War II..."
-          className="w-full bg-white text-stone-900 rounded-xl p-4 border-2 border-stone-200 focus:outline-none focus:border-[#0d9488]"
+          className="w-full bg-white text-stone-900 rounded-xl p-4 border-2 border-stone-200 focus:outline-none focus:border-[#2563eb]"
         />
       </div>
 
       {method === 'scan' && (
         <div className="mb-5">
           <label className="text-stone-600 text-sm mb-2 block font-medium">Upload Image</label>
-          <div className="border-2 border-dashed border-stone-300 rounded-2xl p-6 text-center hover:border-[#0d9488] transition-colors">
+          <div className="border-2 border-dashed border-stone-300 rounded-2xl p-6 text-center hover:border-[#2563eb] transition-colors">
             <input
               type="file"
               accept="image/*"
@@ -233,14 +233,14 @@ export default function NewTopicPage({ params }: { params: Promise<{ id: string 
           value={notes}
           onChange={(e) => setNotes(e.target.value)}
           placeholder="Enter your study notes here... You can paste text from documents or type manually."
-          className="w-full bg-white text-stone-900 rounded-xl p-4 min-h-[300px] resize-y border-2 border-stone-200 focus:outline-none focus:border-[#0d9488] placeholder-stone-400"
+          className="w-full bg-white text-stone-900 rounded-xl p-4 min-h-[300px] resize-y border-2 border-stone-200 focus:outline-none focus:border-[#2563eb] placeholder-stone-400"
         />
       </div>
 
       <button
         onClick={handleSave}
         disabled={!topicName.trim() || !notes.trim() || isSaving}
-        className="w-full py-4 bg-[#0d9488] text-white rounded-xl font-semibold hover:bg-[#115e59] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
+        className="w-full py-4 bg-[#2563eb] text-white rounded-xl font-semibold hover:bg-[#1d4ed8] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
       >
         {isSaving ? 'Generating cards...' : 'Save & Generate Cards'}
       </button>

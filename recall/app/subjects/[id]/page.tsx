@@ -23,7 +23,7 @@ export default function SubjectDetailPage() {
     return (
       <div className="max-w-2xl mx-auto px-4 py-8">
         <p className="text-stone-500">Subject not found</p>
-        <Link href="/subjects" className="text-[#0d9488] hover:underline mt-4 block font-medium">Back to subjects</Link>
+        <Link href="/subjects" className="text-[#2563eb] hover:underline mt-4 block font-medium">Back to subjects</Link>
       </div>
     );
   }
@@ -81,7 +81,7 @@ export default function SubjectDetailPage() {
           <p className="text-stone-500 text-sm font-medium">Cards</p>
         </div>
         <div className="bg-white rounded-2xl p-5 flex-1 text-center border border-stone-200/80 shadow-sm shadow-stone-100/50">
-          <p className="text-2xl font-bold text-[#0d9488]">{stats.dueCount}</p>
+          <p className="text-2xl font-bold text-[#2563eb]">{stats.dueCount}</p>
           <p className="text-stone-500 text-sm font-medium">Due</p>
         </div>
       </div>
@@ -90,7 +90,7 @@ export default function SubjectDetailPage() {
         <h2 className="text-lg font-semibold text-stone-800">Topics</h2>
         <Link
           href={`/subjects/${subjectId}/new`}
-          className="px-4 py-2 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+          className="px-4 py-2 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
         >
           + New Topic
         </Link>
@@ -102,7 +102,7 @@ export default function SubjectDetailPage() {
           <p className="text-stone-500 mb-4">No topics yet</p>
           <Link
             href={`/subjects/${subjectId}/new`}
-            className="px-6 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm inline-block"
+            className="px-6 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm inline-block"
           >
             Create Your First Topic
           </Link>

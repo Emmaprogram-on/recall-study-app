@@ -33,12 +33,12 @@ export default function StudyPage() {
           <h2 className="text-2xl font-bold text-stone-900 mb-2">All caught up!</h2>
           <p className="text-stone-500">No cards due for review right now.</p>
         </div>
-        <Link
-          href="/"
-          className="px-6 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
-        >
-          Back to Dashboard
-        </Link>
+          <Link
+            href="/dashboard"
+            className="px-6 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
+          >
+            Back to Dashboard
+          </Link>
       </div>
     );
   }
@@ -53,36 +53,36 @@ export default function StudyPage() {
     return (
       <div className="min-h-[70vh] flex flex-col items-center justify-center gap-8 px-4">
         <div className="text-center">
-          <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-br from-[#0d9488] to-emerald-500 flex items-center justify-center text-4xl shadow-lg shadow-teal-900/20">🎉</div>
+          <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-br from-[#2563eb] to-emerald-500 flex items-center justify-center text-4xl shadow-lg shadow-blue-900/20">🎉</div>
           <h2 className="text-3xl font-bold text-stone-900 mb-2">Session Complete!</h2>
           <p className="text-stone-500">Great work. Keep the streak going.</p>
         </div>
 
-        <div className="grid grid-cols-3 gap-4">
-          <div className="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm shadow-stone-200/50 text-center">
-            <p className="text-3xl font-bold text-stone-900">{sessionStats.reviewed}</p>
-            <p className="text-stone-500 text-sm mt-1">Cards Reviewed</p>
+        <div className="grid grid-cols-3 gap-3 sm:gap-4">
+          <div className="bg-white rounded-2xl p-4 sm:p-6 border border-stone-200/80 shadow-sm shadow-stone-200/50 text-center">
+            <p className="text-2xl sm:text-3xl font-bold text-stone-900">{sessionStats.reviewed}</p>
+            <p className="text-stone-500 text-xs sm:text-sm mt-1">Cards Reviewed</p>
           </div>
-          <div className="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm shadow-stone-200/50 text-center">
-            <p className="text-3xl font-bold text-emerald-600">{accuracy}%</p>
-            <p className="text-stone-500 text-sm mt-1">Accuracy</p>
+          <div className="bg-white rounded-2xl p-4 sm:p-6 border border-stone-200/80 shadow-sm shadow-stone-200/50 text-center">
+            <p className="text-2xl sm:text-3xl font-bold text-emerald-600">{accuracy}%</p>
+            <p className="text-stone-500 text-xs sm:text-sm mt-1">Accuracy</p>
           </div>
-          <div className="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm shadow-stone-200/50 text-center">
-            <p className="text-3xl font-bold text-[#0d9488]">{Math.round(timeSpent / 60000)}m</p>
-            <p className="text-stone-500 text-sm mt-1">Time Spent</p>
+          <div className="bg-white rounded-2xl p-4 sm:p-6 border border-stone-200/80 shadow-sm shadow-stone-200/50 text-center">
+            <p className="text-2xl sm:text-3xl font-bold text-[#2563eb]">{Math.round(timeSpent / 60000)}m</p>
+            <p className="text-stone-500 text-xs sm:text-sm mt-1">Time Spent</p>
           </div>
         </div>
 
         <div className="flex gap-4">
           <Link
-            href="/"
+            href="/dashboard"
             className="px-6 py-2.5 bg-stone-100 text-stone-700 rounded-xl font-medium hover:bg-stone-200 transition"
           >
             Dashboard
           </Link>
           <button
             onClick={() => window.location.reload()}
-            className="px-6 py-2.5 bg-[#0d9488] text-white rounded-xl font-medium hover:bg-[#115e59] transition shadow-sm"
+            className="px-6 py-2.5 bg-[#2563eb] text-white rounded-xl font-medium hover:bg-[#1d4ed8] transition shadow-sm"
           >
             Study More
           </button>
@@ -96,13 +96,13 @@ export default function StudyPage() {
     return (
       <div className="min-h-[70vh] flex flex-col items-center justify-center gap-8 px-4">
         <div className="text-center">
-          <div className="w-24 h-24 mx-auto mb-4 rounded-3xl bg-gradient-to-br from-[#0d9488] to-teal-400 flex items-center justify-center text-5xl shadow-xl shadow-teal-900/15">📚</div>
+          <div className="w-24 h-24 mx-auto mb-4 rounded-3xl bg-gradient-to-br from-[#2563eb] to-blue-400 flex items-center justify-center text-5xl shadow-xl shadow-blue-900/15">📚</div>
           <h2 className="text-3xl font-bold text-stone-900 mb-3">Ready to Review?</h2>
           <p className="text-stone-500">You have {cards.length} cards waiting.</p>
         </div>
 
         <div className="bg-white rounded-2xl p-8 text-center w-72 border border-stone-200/80 shadow-lg shadow-stone-200/50">
-          <p className="text-5xl font-bold text-[#0d9488] mb-2">{cards.length}</p>
+          <p className="text-5xl font-bold text-[#2563eb] mb-2">{cards.length}</p>
           <p className="text-stone-500">Cards Due</p>
           <div className="mt-5 pt-5 border-t border-stone-100">
             <p className="text-xl text-stone-700">~{estimatedMinutes} min</p>
@@ -112,7 +112,7 @@ export default function StudyPage() {
 
         <button
           onClick={() => setSessionStarted(true)}
-          className="px-8 py-4 bg-[#0d9488] text-white text-lg font-semibold rounded-2xl hover:bg-[#115e59] transition shadow-lg shadow-teal-900/20"
+          className="px-8 py-4 bg-[#2563eb] text-white text-lg font-semibold rounded-2xl hover:bg-[#1d4ed8] transition shadow-lg shadow-blue-900/20"
         >
           Start Review
         </button>
@@ -195,8 +195,8 @@ export default function StudyPage() {
           </span>
         </div>
 
-        <div className="bg-white rounded-2xl p-8 mb-6 border border-stone-200/80 shadow-lg shadow-stone-200/50">
-          <p className="text-xl text-stone-800 leading-relaxed font-medium">{currentCard.front}</p>
+        <div className="bg-white rounded-2xl p-6 sm:p-8 mb-6 border border-stone-200/80 shadow-lg shadow-stone-200/50">
+          <p className="text-lg sm:text-xl text-stone-800 leading-relaxed font-medium">{currentCard.front}</p>
         </div>
 
         {currentCard.type === 'true-false' ? (
@@ -204,14 +204,14 @@ export default function StudyPage() {
             <button
               onClick={() => { setUserAnswer('True'); handleRate('medium'); }}
               disabled={hasAnswered}
-              className="py-4 bg-white border-2 border-stone-200 text-stone-700 rounded-xl font-medium hover:border-[#0d9488] hover:text-[#0d9488] transition disabled:opacity-50 disabled:cursor-not-allowed"
+              className="py-4 bg-white border-2 border-stone-200 text-stone-700 rounded-xl font-medium hover:border-[#2563eb] hover:text-[#2563eb] transition disabled:opacity-50 disabled:cursor-not-allowed"
             >
               True
             </button>
             <button
               onClick={() => { setUserAnswer('False'); handleRate('medium'); }}
               disabled={hasAnswered}
-              className="py-4 bg-white border-2 border-stone-200 text-stone-700 rounded-xl font-medium hover:border-[#0d9488] hover:text-[#0d9488] transition disabled:opacity-50 disabled:cursor-not-allowed"
+              className="py-4 bg-white border-2 border-stone-200 text-stone-700 rounded-xl font-medium hover:border-[#2563eb] hover:text-[#2563eb] transition disabled:opacity-50 disabled:cursor-not-allowed"
             >
               False
             </button>
@@ -224,13 +224,13 @@ export default function StudyPage() {
               onKeyDown={handleKeyDown}
               disabled={hasAnswered}
               placeholder="Type your answer..."
-              className="w-full bg-white text-stone-800 rounded-xl p-4 mb-4 resize-none min-h-[120px] border-2 border-stone-200 focus:outline-none focus:border-[#0d9488] disabled:opacity-50 disabled:cursor-not-allowed placeholder-stone-400"
+              className="w-full bg-white text-stone-800 rounded-xl p-4 mb-4 resize-none min-h-[120px] border-2 border-stone-200 focus:outline-none focus:border-[#2563eb] disabled:opacity-50 disabled:cursor-not-allowed placeholder-stone-400"
             />
             {!hasAnswered && (
               <button
                 onClick={handleSubmit}
                 disabled={!userAnswer.trim()}
-                className="w-full py-3.5 bg-[#0d9488] text-white rounded-xl font-semibold hover:bg-[#115e59] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
+                className="w-full py-3.5 bg-[#2563eb] text-white rounded-xl font-semibold hover:bg-[#1d4ed8] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
               >
                 Submit Answer
               </button>
@@ -245,13 +245,13 @@ export default function StudyPage() {
               onKeyDown={handleKeyDown}
               disabled={hasAnswered}
               placeholder="Type your answer..."
-              className="w-full bg-white text-stone-800 rounded-xl p-4 mb-4 border-2 border-stone-200 focus:outline-none focus:border-[#0d9488] disabled:opacity-50 disabled:cursor-not-allowed placeholder-stone-400"
+              className="w-full bg-white text-stone-800 rounded-xl p-4 mb-4 border-2 border-stone-200 focus:outline-none focus:border-[#2563eb] disabled:opacity-50 disabled:cursor-not-allowed placeholder-stone-400"
             />
             {!hasAnswered && (
               <button
                 onClick={handleSubmit}
                 disabled={!userAnswer.trim()}
-                className="w-full py-3.5 bg-[#0d9488] text-white rounded-xl font-semibold hover:bg-[#115e59] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
+                className="w-full py-3.5 bg-[#2563eb] text-white rounded-xl font-semibold hover:bg-[#1d4ed8] transition disabled:opacity-50 disabled:cursor-not-allowed shadow-sm"
               >
                 Submit Answer
               </button>
